@@ -1,0 +1,32 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Setup",
+      "description": "Install the software agents and choose the chat language.",
+      "skills": [
+        "software-agent-skills"
+      ]
+    },
+    {
+      "title": "General",
+      "description": "Skills that any agent can use.",
+      "skills": [
+        "distill-references",
+        "check-markdown-lint",
+        "check-shell-directives",
+        "check-repo-consistency",
+        "evaluate-skill"
+      ]
+    },
+    {
+      "title": "Prompt engineering",
+      "description": "Skills of the prompt-architect agent: draft and audit prompts.",
+      "skills": [
+        "prompt-draft-structure",
+        "prompt-audit-quality"
+      ]
+    }
+  ]
+}
