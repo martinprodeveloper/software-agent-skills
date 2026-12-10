@@ -168,6 +168,8 @@ npx skills@latest update
 
 Depois execute `/software-agent-skills` de novo: ele compara os arquivos dos agentes e pergunta antes de sobrescrever os que mudaram.
 
+As skills que o instalador adicionou ficam na versão que ele instalou, então o `update` não as altera: execute `/software-agent-skills` para ver a versão mais nova e passar para ela.
+
 O `update` substitui cada skill instalada que mudou no repositório, e as alterações que você fez dentro dela se perdem, sem aviso da CLI de skills. Para manter a sua própria versão, não edite as cópias instaladas: faça as alterações no seu próprio clone ou fork e instale a partir dele. Com um fork, `npx skills@latest add <seu-usuario>/software-agent-skills --skill '*'`, e o `update` passa a seguir o seu fork.
 
 Se você instalou a partir de uma pasta local, como o seu próprio clone, o `update` pula essas skills. Execute o `add` de novo com a pasta e depois `/software-agent-skills`:
