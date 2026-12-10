@@ -1,23 +1,34 @@
 // Source of every skill's scripts/start.js. Never edit the copies: run scripts/build-agents.sh.
-// Prints the shared config and the skill's labels in the configured language. It changes nothing.
+// Prints version, language, this skill's own section of the preferences and the skill's labels in
+// the configured language. It never prints any other value, and it changes nothing.
 const fs = require("fs");
 const path = require("path");
 const os = require("os");
 
 const COLUMNS = { en: "English", es: "Spanish", pt: "Portuguese" };
 
+const skill = path.basename(path.join(__dirname, ".."));
 let raw = "{}";
+let problem;
 try {
   raw = fs.readFileSync(path.join(os.homedir(), ".config", "software-agent-skills", "config.json"), "utf8");
 } catch (error) {
   // Only a missing file is an empty config: any other error must not look like one, or it would be overwritten.
-  if (error.code !== "ENOENT") raw = "(could not be read: " + error.code + ")";
+  if (error.code !== "ENOENT") problem = "(could not be read: " + error.code + ")";
 }
+// Only known fields are printed: the file may hold values that this skill has no reason to see.
+let shown = {};
 let language;
 try {
-  language = JSON.parse(raw).language;
-} catch {}
-console.log("Config:\n" + raw.trim());
+  const config = JSON.parse(raw);
+  language = config.language;
+  shown = { version: config.version, language };
+  const own = config.skills?.[skill];
+  if (own !== undefined) shown.skills = { [skill]: own };
+} catch {
+  problem = problem || "(not valid JSON)";
+}
+console.log("Config:\n" + (problem || JSON.stringify(shown, null, 2)));
 
 const wanted = COLUMNS[language];
 console.log("\nLabels (" + (wanted || "every language: " + Object.values(COLUMNS).join(" | ")) + "):");
