@@ -85,10 +85,12 @@ Where each tool keeps skills, as the skills CLI installs them, with the tool's i
 | --- | --- | --- | --- |
 | Claude Code | `claude-code` | `./.claude/skills/` | `~/.claude/skills/` |
 | Codex | `codex` | `./.agents/skills/` | `~/.agents/skills/` |
-| Cursor | `cursor` | `./.agents/skills/` | `~/.cursor/skills/` |
-| Gemini CLI | `gemini-cli` | `./.agents/skills/` | `~/.gemini/skills/` |
-| GitHub Copilot | `github-copilot` | `./.agents/skills/` | `~/.copilot/skills/` |
-| OpenCode | `opencode` | `./.agents/skills/` | `~/.config/opencode/skills/` |
+| Cursor | `cursor` | `./.agents/skills/` | `~/.cursor/skills/` and `~/.agents/skills/` |
+| Gemini CLI | `gemini-cli` | `./.agents/skills/` | `~/.gemini/skills/` and `~/.agents/skills/` |
+| GitHub Copilot | `github-copilot` | `./.agents/skills/` | `~/.copilot/skills/` and `~/.agents/skills/` |
+| OpenCode | `opencode` | `./.agents/skills/` | `~/.config/opencode/skills/` and `~/.agents/skills/` |
+
+When a row names two global folders, both are the tool's global skills folder: look in both, and a skill is there when either one has it.
 
 How to call an installed agent, by tool:
 

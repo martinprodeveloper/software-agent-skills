@@ -148,6 +148,8 @@ Para outra ferramenta, copie para a pasta de agentes dela o arquivo dessa ferram
 | Projeto | As pastas de skills e de agentes da sua ferramenta, no projeto (no Claude Code, `.claude/skills/` e `.claude/agents/`) | Você quer os agentes só em um projeto, ou quer versioná-los com a equipe no git. |
 | Global | As pastas de skills e de agentes da sua ferramenta, na sua pasta de usuário (no Claude Code, `~/.claude/skills/` e `~/.claude/agents/`) | Você quer os agentes em todos os seus projetos. |
 
+No Cursor, Gemini CLI, GitHub Copilot e OpenCode, as skills globais podem ficar em `~/.agents/skills/`, uma pasta que essas ferramentas também leem.
+
 Instale as skills e os agentes no mesmo escopo: um agente global usado em outro projeto não encontra as skills instaladas só neste. O instalador recomenda o escopo onde encontra as skills.
 
 ## Idioma e configuração
