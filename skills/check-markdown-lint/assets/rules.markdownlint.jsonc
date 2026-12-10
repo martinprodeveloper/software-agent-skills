@@ -1,0 +1,19 @@
+// Rule set of the check-markdown-lint skill.
+// Keep it in sync with references/rules.md: both paths must check the same rules.
+// MD013 (line-length), MD033 (no-inline-html) and MD041 (first-line-heading) stay off,
+// like every rule that is not listed here.
+{
+  "default": false,
+  "MD001": true,
+  "MD003": { "style": "atx" },
+  "MD004": { "style": "consistent" },
+  "MD009": { "br_spaces": 0 },
+  "MD010": { "code_blocks": false },
+  "MD012": true,
+  "MD022": true,
+  "MD025": true,
+  "MD031": true,
+  "MD032": true,
+  "MD040": true,
+  "MD047": true
+}
