@@ -148,6 +148,8 @@ Para otra herramienta, copia en su carpeta de agentes el archivo de esa herramie
 | Proyecto | Las carpetas de skills y de agentes de tu herramienta, en el proyecto (en Claude Code, `.claude/skills/` y `.claude/agents/`) | Quieres los agentes solo en un proyecto, o versionarlos con el equipo en git. |
 | Global | Las carpetas de skills y de agentes de tu herramienta, en tu carpeta de usuario (en Claude Code, `~/.claude/skills/` y `~/.claude/agents/`) | Quieres los agentes en todos tus proyectos. |
 
+En Cursor, Gemini CLI, GitHub Copilot y OpenCode, las skills globales pueden quedar en `~/.agents/skills/`, una carpeta que estas herramientas también leen.
+
 Instala las skills y los agentes en el mismo alcance: un agente global usado en otro proyecto no encuentra las skills instaladas solo en este. El instalador te recomienda el alcance donde encuentra las skills.
 
 ## Idioma y configuración

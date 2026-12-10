@@ -148,6 +148,8 @@ For another tool, copy that tool's file from `skills/software-agent-skills/asset
 | Project | The skills and agents folders of your tool, in the project (in Claude Code, `.claude/skills/` and `.claude/agents/`) | You want the agents only in one project, or you want to version them with the team in git. |
 | Global | The skills and agents folders of your tool, in your user folder (in Claude Code, `~/.claude/skills/` and `~/.claude/agents/`) | You want the agents in every project. |
 
+In Cursor, Gemini CLI, GitHub Copilot and OpenCode, global skills can be in `~/.agents/skills/`, a folder these tools also read.
+
 Install the skills and the agents at the same scope: a global agent used in another project does not find the skills installed only in this one. The installer recommends the scope where it finds the skills.
 
 ## Language and configuration
