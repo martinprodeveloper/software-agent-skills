@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Builds each agent's file for every supported AI coding tool from its source, and copies
-# scripts/skill-start.js into every skill that has assets/labels.md.
+# scripts/skill-start.js and scripts/skill-save.js into every skill that has assets/labels.md,
+# and scripts/read-redacted.js into the skills that read the user's files.
 #
 # The source of an agent is its Claude Code file: skills/software-agent-skills/assets/<agent>.md.
 # This script writes, next to it, the native agent file of each other tool:
@@ -165,6 +166,12 @@ for dir in "$ROOT"/skills/*/; do
   [ -f "${dir}assets/labels.md" ] || continue
   [ "$CHECK" -eq 1 ] || mkdir -p "${dir}scripts"
   emit "${dir}scripts/start.js" < "$ROOT/scripts/skill-start.js"
+  emit "${dir}scripts/save.js" < "$ROOT/scripts/skill-save.js"
+done
+
+# The skills that read the user's files get a copy of the reader that hides secrets.
+for skill in distill-references evaluate-skill; do
+  emit "$ROOT/skills/$skill/scripts/read-redacted.js" < "$ROOT/scripts/read-redacted.js"
 done
 
 exit "$status"

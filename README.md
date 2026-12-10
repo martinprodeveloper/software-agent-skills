@@ -168,6 +168,8 @@ npx skills@latest update
 
 Then run `/software-agent-skills` again: it compares the agent files and asks before overwriting the ones that changed.
 
+Skills that the installer added stay on the release it installed, so `update` leaves them as they are: run `/software-agent-skills` to see the newest release and move to it.
+
 `update` replaces each installed skill that changed in the repository, and the edits you made inside it are lost, without a warning from the skills CLI. To keep your own version, do not edit the installed copies: make your changes in your own clone or fork and install from it. With a fork, `npx skills@latest add <your-user>/software-agent-skills --skill '*'`, and `update` then follows your fork.
 
 If you installed from a local folder, such as your own clone, `update` skips those skills. Run `add` again with the folder, then `/software-agent-skills`:

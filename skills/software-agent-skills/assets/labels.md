@@ -27,6 +27,7 @@ Labels, by configured language. The Step 0 script prints them.
 | Update the skills, Do not update | Actualizar las skills, No actualizar | Atualizar as skills, Não atualizar |
 | The settings, your saved corrections and the cache are deleted too. | También se borran la configuración, tus correcciones guardadas y la caché. | A configuração, as suas correções salvas e o cache também são apagados. |
 | You chose: `<scope>` and `<what>`. | Elegiste: `<scope>` y `<what>`. | Você escolheu: `<scope>` e `<what>`. |
+| Installed version: `<installed>`. Newest release: `<newest>`. | Versión instalada: `<installed>`. Versión más nueva: `<newest>`. | Versão instalada: `<installed>`. Versão mais nova: `<newest>`. |
 | Ends here; nothing you chose is installed or updated. The chat language stays saved. | Termina aquí; no se instala ni se actualiza nada de lo que elegiste. El idioma del chat queda guardado. | Encerra aqui; nada do que você escolheu é instalado nem atualizado. O idioma do chat fica salvo. |
 | Ends here; `<skills>` stay installed and nothing else is done. The chat language stays saved. | Termina aquí; `<skills>` quedan instaladas y no se hace nada más. El idioma del chat queda guardado. | Encerra aqui; `<skills>` continuam instaladas e nada mais é feito. O idioma do chat fica salvo. |
 | Not installed: `<skills>`. | Sin instalar: `<skills>`. | Sem instalar: `<skills>`. |
